@@ -1,5 +1,7 @@
 # Contributing to GuardEx
 
+Welcome! We're excited that you'd like to contribute to GuardEx. This guide will help you get started and ensure a smooth contribution process.
+
 Thank you for considering contributing to GuardEx! This document provides guidelines for contributing to the project.
 
 ## Getting Started
